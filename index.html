@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kopi Nusantara — Beranda</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Style external -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand">Kopi Nusantara</a>
+    <nav class="nav">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil Kami</a>
+      <a href="#produk">Produk</a>
+      <a href="#lokasi">Lokasi</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle">☰</button>
+  </div>
+</header>
+
+
+  <!-- HERO / SPANDUK FOTO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-left">
+        <h1 id="greeting">Hai, <span id="user-name">Pengunjung</span>!</h1>
+        <p class="lead">Selamat datang di <strong>Kopi Nusantara</strong> — tempat Anda menikmati cita rasa kopi terbaik dari penjuru Indonesia.</p>
+        <a href="#produk" class="btn">Jelajahi Produk</a>
+      </div>
+      <div class="hero-right">
+        <img src="img/kopi.jpg" alt="Spanduk Kopi Nusantara" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK (SAMPLE GRID) -->
+  <section id="produk" class="section">
+    <div class="container">
+      <h2>Produk Unggulan</h2>
+      <div class="grid-3">
+        <article class="product">
+          <img src="img/kopo-gayo-aceh.jpg" alt="Kopi Aceh">
+          <h5>Kopi Gayo Aceh</h5>
+          <p>Profil rasa: cokelat, karamel, aftertaste panjang.</p>
+        </article>
+        <article class="product">
+          <img src="img/kopi-toraja.jpg" alt="Kopi Toraja">
+          <h5>Kopi Toraja</h5>
+          <p>Profil rasa: earthy, herbal, body penuh.</p>
+        </article>
+        <article class="product">
+          <img src="img/kopi-luwak.jpg" alt="Kopi Flores">
+          <h5>Kopi Luwak</h5>
+          <p>Profil rasa: Sangat halus, Keasaman rendah, Aroma kompleks.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- lokasi -->
+    <section id="lokasi" class="lokasi-section">
+        <h2>Lokasi Kami</h2>
+        <p>Temukan kedai Kopi Nusantara kami dan rasakan suasana khas Indonesia
+      sambil menikmati kopi terbaik dari seluruh penjuru Nusantara.</p>
+
+        <div class="maps-wrapper">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3626.014253148006!2d111.99441390112949!3d-7.8317169710873245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7857d01b493a5f%3A0xf548999c9bdfff49!2sBedjo%20Coffee%203!5e1!3m2!1sid!2sid!4v1763548234110!5m2!1sid!2sid"
+                allowfullscreen="" 
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- kontak -->
+    <section id="kontak" class="section alt">
+    <div class="container">
+        <h2>Kirim Pesan kepada Kami</h2>
+        <div class="kontak-wrapper">
+        <!-- FORM KONTAK -->
+          <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                  <label for="nama">Nama</label>
+                  <input type="text" id="nama" name="nama" required minlength="3" placeholder="Nama lengkap">
+                  <small class="error" id="error-nama"></small>
+              </div>
+
+              <div class="form-row">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+                  <small class="error" id="error-email"></small>
+              </div>
+              <div class="form-row">
+                  <label for="pesan">Pesan</label>
+                  <textarea id="pesan" name="pesan" rows="5" required minlength="10" placeholder="Tulis pesan Anda..."></textarea>
+                  <small class="error" id="error-pesan"></small>
+              </div>
+
+              <div class="form-actions">
+                  <button type="submit" class="btn">Kirim</button>
+              </div>
+          </form>
+          <div id="submit-result" class="submit-result" aria-live="polite" hidden>
+              <h3>Data yang dikirim</h3>
+              <pre id="result-json"></pre>
+          </div>
+        </div>
+    </div>
+    </section>
+
+  <!-- FOOTER -->
+<footer class="coffee-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2 class="brand-title">☕ Kopi Nusantara</h2>
+            <p class="brand-desc">Meracik cita rasa kopi khas Indonesia dengan kualitas terbaik.</p>
+            <p class="brand-address">📍 Kediri, Jawa Timur</p>
+        </div>
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="profil.html">Profil Kami</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#lokasi">Lokasi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+        <div class="footer-social">
+            <h4>Ikuti Kami</h4>
+            <p class="social">@kopinusantara</p>
+        </div>
+    </div>
+</footer>
+
+
+  <!-- Skrip eksternal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
